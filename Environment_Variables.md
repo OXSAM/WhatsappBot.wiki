@@ -1,7 +1,11 @@
-Copy Paste key and Enter desired Values. SESSION_ID and DATABASE_URL Mandatory!!!
+### Copy Paste key and Enter desired Values. SESSION_ID and DATABASE_URL Mandatory!!!
+
 SESSION_ID - You get after successful scan.
+
 SUDO - your primary number or other number to use bot. Example
+
 SUDO = 987654321,911234567890
+'''
 PREFIX - Your prefix. Example
 PREFIX = !
 PREFIX = bot
@@ -44,5 +48,6 @@ RMBG_KEY - remove.bg api key. Example
 RMBG_KEY = key_from_api
 MAX_UPLOAD - Max MB file bot uploads.
 MAX_UPLOAD = 2048
+'''
 DATABASE_URL - Get it from [HERE](https://github.com/OXSAM/WhatsappBot/wiki/DATABASE_URL) or Don't add. depends platform
 PORT - port for server. default 3000
